@@ -1,3 +1,7 @@
 import { Routes } from '@angular/router';
+import { Cartelera } from './pages/cartelera/cartelera'
 
-export const routes: Routes = [];
+// cuando entre en localhost/cartelera Angular va a mostrar el componente Cartelera
+export const routes: Routes = [
+  { path: 'cartelera', component: Cartelera }
+];
