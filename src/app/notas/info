@@ -1,0 +1,16 @@
+
+export const routes: Routes = [
+  { path: 'cartelera', component: Cartelera }
+];
+
+******
+
+// Routes: Indica como deben estar definidas las rutas
+// Path: Dirección que se escribe en el navegador
+// component: Componente que se va a mostrar
+
+como en el app.ts tengo esto:
+@Component({
+  imports: [RouterOutlet]
+
+en app.html tengo que poner <router-outlet />
