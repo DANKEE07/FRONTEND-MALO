@@ -1,1 +1,306 @@
-/*Este es el CSS de cartelera*/
+/* CSS DE CARTELERA */
+
+
+  /* =================================
+     BARRA DE NAVEGACIÓN
+     ================================= */
+
+.header-barra-navegacion {
+  background-color: var(--bg-main);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.contenido-barra-navegacion {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.titulo-inicio {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.barra-navegacion-links {
+  display: flex;
+  gap: 32px;
+}
+
+.barra-navegacion-links a {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  padding: 4px 0;
+}
+
+.barra-navegacion-links a:hover {
+  color: var(--text-primary);
+}
+
+.comprar_entradas {
+  background-color: var(--accent-coral);
+  color: #120d1d;
+  font-weight: 700;
+  padding: 10px 20px;
+  border-radius: 999px;
+}
+
+.comprar_entradas:hover {
+  background-color: var(--accent-coral-hover);
+}
+
+
+/* =================================
+   SECCIÓN PRINCIPAL (HERO)
+   ================================= */
+
+.hero {
+  padding: 72px 0 84px;
+  background-color: var(--bg-main);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.85fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.badge-outline {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--accent-coral);
+  border: 1px solid var(--accent-coral);
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.hero-info h1 {
+  font-size: 4rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.meta-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+}
+
+.age-pill {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: var(--text-primary);
+  font-size: 0.75rem;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.synopsis {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  max-width: 500px;
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+
+.btn-primary {
+  display: inline-block;
+  background-color: var(--accent-coral);
+  color: #120d1d;
+  font-weight: 700;
+  padding: 13px 26px;
+  border-radius: 25px;
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-coral-hover);
+}
+
+
+/* Tarjeta de la derecha del Hero */
+
+.hero-card-preview {
+  background-color: var(--bg-card);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 18px;
+}
+
+.preview-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+  margin-bottom: 14px;
+}
+
+.preview-poster {
+  border-radius: 14px;
+  overflow: hidden;
+  aspect-ratio: 4 / 4.4;
+}
+
+.preview-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+/* =================================
+   SECCIÓN DE CARTELERA
+   ================================= */
+
+.section {
+  padding: 64px 0 96px;
+}
+
+.header {
+  margin-bottom: 36px;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent-coral);
+  margin-bottom: 6px;
+}
+
+.header h2 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+
+/* Cuadrícula de películas */
+
+.peliculas {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+
+/* Tarjetas individuales */
+
+.tarjetas-peliculas {
+  background-color: var(--bg-card);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.tarjetas-peliculas:hover {
+  background-color: var(--bg-card-hover);
+}
+
+.poster-wrapper {
+  width: 100%;
+  aspect-ratio: 3 / 3.7;
+  overflow: hidden;
+}
+
+.poster-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.card-body h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: var(--text-primary);
+}
+
+.movie-meta {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  margin-bottom: 18px;
+}
+
+
+/* Clasificación de las películas */
+
+.times-label {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+  margin-top: 10px;
+}
+
+.times-label + span {
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.04);
+  color: var(--text-primary);
+  font-size: 0.8rem;
+  padding: 6px 14px;
+  border-radius: 8px;
+}
+
+
+/* =================================
+   ADAPTACIÓN A TABLETS Y MÓVILES
+   ================================= */
+
+@media (max-width: 1024px) {
+
+  .peliculas {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .hero-card-preview {
+    max-width: 440px;
+  }
+
+}
+
+@media (max-width: 640px) {
+
+  .barra-navegacion-links {
+    display: none;
+  }
+
+  .hero-info h1 {
+    font-size: 2.8rem;
+  }
+
+  .peliculas {
+    grid-template-columns: 1fr;
+  }
+
+}

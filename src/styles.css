@@ -1,1 +1,29 @@
 /* You can add global styles to this file, and also import other style files */
+
+/*Por lo que dice arriba y por lo que he buscado en google, esto es como un .css general, para definir el estilo globalmente para toda la aplicación*/
+
+/* Colores de la página */
+:root {
+  --bg-main: #0c0a15;
+  --bg-card: #1a162d;
+  --bg-card-hover: #211c38;
+  --accent-coral: #f28482;
+  --accent-coral-hover: #f59b99;
+  --text-primary: #ffffff;
+  --text-secondary: #a09cb8;
+  --text-muted: #6e6a85;
+}
+
+/* Configuración general */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}

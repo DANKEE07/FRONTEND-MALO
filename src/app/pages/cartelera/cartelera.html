@@ -2,25 +2,24 @@
 
 <!-- Barra de navegación -->
 
-<header class="navbar">
+<header class="header-barra-navegacion">
 
-  <div class="container nav-content">
+  <div class="contenido-barra-navegacion">
 
     <!-- Logo -->
-    <a href="#" class="logo">
-      <span class="logo-icon">▶</span>
-      CineTown
-    </a>
+    <a href="#" class="titulo-inicio">CineTown</a>
 
     <!-- Enlaces de navegación -->
-    <nav class="nav-links">
+    <nav class="barra-navegacion-links">
       <a href="#cartelera" class="active">Cartelera</a>
       <a href="#proximos">Próximos estrenos</a>
       <a href="#cine">Nuestro cine</a>
+      <a href="#horario">Horario</a>
+
     </nav>
 
     <!-- Botón de comprar entradas -->
-    <a href="#cartelera" class="btn-primary">
+    <a href="#cartelera" class="comprar_entradas">
       Comprar entradas
     </a>
 
@@ -29,8 +28,8 @@
 </header>
 
 
-<section class="hero"> \
-  <div class="hero-overlay">\</div>
+<section class="hero">
+  <div class="hero-overlay"></div>
 
   <div class="container hero-grid">
 
@@ -43,8 +42,8 @@
       <div class="meta-row">
         <span>Anime · Acción</span>
         <span class="dot">•</span>
-        <span>El arco de Reze</span>
-        <span class="age-pill">+16</span>
+        <span>Chainsaw Man: El arco de Reze</span>
+        <span class="age-pill">+18</span>
       </div>
 
       <p class="synopsis">
@@ -74,7 +73,7 @@
 <!-- Sección En Cartelera -->
 <section id="cartelera" class="section container">
 
-  <div class="section-header">
+  <div class="header">
     <div>
       <span class="eyebrow">CINETOWN EN PANTALLA</span>
       <h2>En cartelera</h2>
@@ -83,50 +82,28 @@
   </div>
 
   <!-- Películas -->
-  <div class="movies-grid">
+  <div class="peliculas">
 
-    <!-- Chainsaw Man -->
-    <article class="movie-card">
-      <div class="poster-wrapper">
-        <span class="badge-yellow">ESTRENO</span>
-        <img src="/imagenes/peliculas/CSMREZEARC.jpg" alt="Chainsaw Man: Reze Arc">
-      </div>
+    @for (pelicula of peliculas; track pelicula.titulo) {
 
-      <div class="card-body">
-        <h3>Chainsaw Man: Reze Arc</h3>
-        <p class="movie-meta">Acción · Aventura · 300 min</p>
-        <span class="times-label">CLASIFICACIÓN</span>
-        <span>+18</span>
-      </div>
-    </article>
+      <article class="tarjetas-peliculas">
 
-    <!-- El Caballero Oscuro -->
-    <article class="movie-card">
-      <div class="poster-wrapper">
-        <img src="/imagenes/peliculas/BATMANDARKNIGHT.jpg" alt="El Caballero Oscuro">
-      </div>
+        <div class="poster-wrapper">
+          <img src="/imagenes/peliculas/CSMREZEARC.jpg" [alt]="pelicula.titulo">
+        </div>
+        <div class="card-body">
+          <h3>{{ pelicula.titulo }}</h3>
+          <p class="movie-meta">
+            {{ pelicula.generos }} · {{ pelicula.duracion }} min
+          </p>
 
-      <div class="card-body">
-        <h3>El Caballero Oscuro</h3>
-        <p class="movie-meta">Acción · Drama · 152 min</p>
-        <span class="times-label">CLASIFICACIÓN</span>
-        <span>+16</span>
-      </div>
-    </article>
+          <span class="times-label">CLASIFICACIÓN</span>
+          <span>{{ pelicula.clasificacion }}</span>
+        </div>
 
-    <!-- Shin Godzilla -->
-    <article class="movie-card">
-      <div class="poster-wrapper">
-        <img src="/imagenes/peliculas/SHINGODZILLA.jpg" alt="SHIN GODZILLA">
-      </div>
+      </article>
 
-      <div class="card-body">
-        <h3>Shin Godzilla</h3>
-        <p class="movie-meta">Aventura · Acción · 200 min</p>
-        <span class="times-label">CLASIFICACIÓN</span>
-        <span>+16</span>
-      </div>
-    </article>
+    }
 
   </div>
 </section>
